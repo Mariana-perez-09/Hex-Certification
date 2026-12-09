@@ -1,0 +1,11 @@
+
+{
+  "guides": [
+    {
+      "path": "hex.md"
+    },
+    {
+      "pattern": "guides/*.md"
+    }
+  ]
+}
